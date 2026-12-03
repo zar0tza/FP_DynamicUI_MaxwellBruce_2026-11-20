@@ -17,16 +17,16 @@ MonoBehaviour:
     overrideState: 1
     value: 1
   mode:
-    overrideState: 0
+    overrideState: 1
     value: 1
   intensity:
-    overrideState: 0
-    value: 0
+    overrideState: 1
+    value: 4
   color:
-    overrideState: 0
+    overrideState: 1
     value: {r: 0, g: 0, b: 0, a: 1}
   ambientOnly:
-    overrideState: 0
+    overrideState: 1
     value: 1
   noiseFilterTolerance:
     overrideState: 0
@@ -42,7 +42,7 @@ MonoBehaviour:
     value: 1
   zBias:
     overrideState: 0
-    value: 0.0001
+    value: 0
   directLightingStrength:
     overrideState: 0
     value: 0
@@ -120,10 +120,10 @@ MonoBehaviour:
     value: 1
   temperature:
     overrideState: 0
-    value: 0
+    value: 44
   tint:
     overrideState: 0
-    value: 0
+    value: -19
   colorFilter:
     overrideState: 0
     value: {r: 1, g: 1, b: 1, a: 1}
@@ -171,13 +171,13 @@ MonoBehaviour:
     value: 100
   lift:
     overrideState: 1
-    value: {x: 0, y: 0.14121151, z: 1, w: 0}
+    value: {x: 0.18418169, y: 0.24527863, z: 1, w: 0.010186798}
   gamma:
     overrideState: 1
-    value: {x: 0, y: 0.104012966, z: 1, w: 0}
+    value: {x: 0, y: 0.021634102, z: 1, w: 0.0033955304}
   gain:
     overrideState: 1
-    value: {x: 0.38873303, y: 0.54933214, z: 1, w: 0}
+    value: {x: 0.17125076, y: 0.2555864, z: 1, w: -0.013582137}
   masterCurve:
     overrideState: 0
     value:
